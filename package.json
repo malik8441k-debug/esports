@@ -1,0 +1,20 @@
+{
+  "name": "khelsetu-esports",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace=@khelsetu/api run dev",
+    "dev:mobile": "npm --workspace=mobile run start",
+    "db:migrate": "npm --workspace=@khelsetu/api run migrate",
+    "db:seed": "npm --workspace=@khelsetu/api run seed",
+    "typecheck": "npm --workspace=@khelsetu/shared run typecheck && npm --workspace=@khelsetu/api run typecheck && npm --workspace=mobile run typecheck",
+    "test": "npm --workspace=@khelsetu/shared run test && npm --workspace=@khelsetu/api run test && npm --workspace=mobile run test"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
